@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up — Taleb</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230D1B2A'/><text y='24' x='4' font-size='22' font-family='Inter,sans-serif' font-weight='900' fill='%23F4A017'>T</text></svg>" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="32" height="32" rx="7" fill="#F4A017"/>
+          <text y="24" x="5" font-size="22" font-family="Inter,sans-serif" font-weight="900" fill="#0D1B2A">T</text>
+        </svg>
+        Taleb<span class="gold">.</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="jobs.html">Browse Jobs</a></li>
+        <li><a href="students.html">For Students</a></li>
+        <li><a href="companies.html">For Companies</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="signup.html" class="btn btn-primary">Sign Up</a>
+      </div>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <nav class="mobile-nav">
+    <a href="index.html">Home</a>
+    <a href="jobs.html">Browse Jobs</a>
+    <a href="students.html">For Students</a>
+    <a href="companies.html">For Companies</a>
+  </nav>
+
+  <!-- HERO -->
+  <div class="signup-hero">
+    <div class="container">
+      <div class="tag">Get Started — It's Free</div>
+      <h1>Join Taleb Today</h1>
+      <p>Whether you're a student looking for work or a company looking for talent — you're in the right place.</p>
+    </div>
+  </div>
+
+  <!-- CHOICE -->
+  <div id="signup-choice" class="signup-choice">
+    <div class="container">
+      <div class="signup-choice-grid">
+
+        <div class="signup-choice-card" id="choose-student">
+          <div class="choice-icon">🎓</div>
+          <h2>I'm a Student</h2>
+          <p>Find freelance projects that fit around your university schedule and start building your career.</p>
+          <span class="btn btn-primary btn-lg">Sign Up as Student →</span>
+        </div>
+
+        <div class="signup-choice-card" id="choose-company">
+          <div class="choice-icon">🏢</div>
+          <h2>I'm a Company</h2>
+          <p>Post projects and connect with motivated, university-verified students across Jordan.</p>
+          <span class="btn btn-navy btn-lg">Sign Up as Company →</span>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- STUDENT FORM -->
+  <div id="student-form-section" style="display:none; padding: 72px 0; background: var(--off-white);">
+    <div class="container">
+      <div class="form-container">
+        <button class="form-back" onclick="document.getElementById('signup-choice').style.display='block'; this.closest('[id]').style.display='none';">
+          ← Back
+        </button>
+
+        <h2>Student Sign Up</h2>
+        <p class="form-sub">Create your free profile and start applying to projects today.</p>
+
+        <form id="student-form" action="https://formspree.io/f/mnjejraq" method="POST">
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="s-fname">First Name *</label>
+              <input type="text" id="s-fname" name="first_name" placeholder="Ahmad" required />
+            </div>
+            <div class="form-group">
+              <label for="s-lname">Last Name *</label>
+              <input type="text" id="s-lname" name="last_name" placeholder="Al-Rashid" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="s-email">Email Address *</label>
+            <input type="email" id="s-email" name="email" placeholder="ahmad@ju.edu.jo" required />
+          </div>
+
+          <div class="form-group">
+            <label for="s-phone">Phone Number</label>
+            <input type="tel" id="s-phone" name="phone" placeholder="+962 7X XXX XXXX" />
+          </div>
+
+          <div class="form-group">
+            <label for="s-university">University *</label>
+            <select id="s-university" name="university" required>
+              <option value="" disabled selected>Select your university</option>
+              <option>University of Jordan</option>
+              <option>Jordan University of Science and Technology</option>
+              <option>German Jordanian University</option>
+              <option>Yarmouk University</option>
+              <option>Princess Sumaya University for Technology</option>
+              <option>Al-Ahliyya Amman University</option>
+              <option>Philadelphia University</option>
+              <option>Middle East University</option>
+              <option>Mutah University</option>
+              <option>Hashemite University</option>
+              <option>Applied Science Private University</option>
+              <option>Al-Isra University</option>
+              <option>Al-Zaytoonah University</option>
+              <option>Petra University</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="s-major">Major / Field of Study *</label>
+              <input type="text" id="s-major" name="major" placeholder="e.g. Computer Science" required />
+            </div>
+            <div class="form-group">
+              <label for="s-year">Expected Graduation Year *</label>
+              <select id="s-year" name="graduation_year" required>
+                <option value="" disabled selected>Select year</option>
+                <option>2025</option>
+                <option>2026</option>
+                <option>2027</option>
+                <option>2028</option>
+                <option>2029</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Skills (select all that apply) *</label>
+            <div class="skills-grid">
+              <div><input class="skill-checkbox" type="checkbox" id="sk1" name="skills" value="Graphic Design"><label class="skill-label" for="sk1">Graphic Design</label></div>
+              <div><input class="skill-checkbox" type="checkbox" id="sk2" name="skills" value="Web Development"><label class="skill-label" for="sk2">Web Dev</label></div>
+              <div><input class="skill-checkbox" type="checkbox" id="sk3" name="skills" value="Content Writing"><label class="skill-label" for="sk3">Content Writing</label></div>
+              <div><input class="skill-checkbox" type="checkbox" id="sk4" name="skills" value="Social Media"><label class="skill-label" for="sk4">Social Media</label></div>
+              <div><input class="skill-checkbox" type="checkbox" id="sk5" name="skills" value="Video Editing"><label class="skill-label" for="sk5">Video Editing</label></div>
+              <div><input class="skill-checkbox" type="checkbox" id="sk6" name="skills" value="Translation"><label class="skill-label" for="sk6">Translation</label></div>
+              <div><input class="skill-checkbox" type="checkbox" id="sk7" name="skills" value="Data Analysis"><label class="skill-label" for="sk7">Data Analysis</label></div>
+              <div><input class="skill-checkbox" type="checkbox" id="sk8" name="skills" value="Photography"><label class="skill-label" for="sk8">Photography</label></div>
+              <div><input class="skill-checkbox" type="checkbox" id="sk9" name="skills" value="Other"><label class="skill-label" for="sk9">Other</label></div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="s-portfolio">Portfolio / LinkedIn URL (optional)</label>
+            <input type="url" id="s-portfolio" name="portfolio_url" placeholder="https://your-portfolio.com" />
+          </div>
+
+          <button type="submit" class="form-submit">Create My Profile →</button>
+          <p class="form-note">Free to join. No credit card required. We'll be in touch within 24 hours.</p>
+        </form>
+
+        <div id="student-success" class="form-success">
+          <div class="success-icon">🎉</div>
+          <h3>You're on the list!</h3>
+          <p>Thanks for signing up. We'll review your profile and reach out within 24 hours with your first opportunities.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- COMPANY FORM -->
+  <div id="company-form-section" style="display:none; padding: 72px 0; background: var(--off-white);">
+    <div class="container">
+      <div class="form-container">
+        <button class="form-back" onclick="document.getElementById('signup-choice').style.display='block'; this.closest('[id]').style.display='none';">
+          ← Back
+        </button>
+
+        <h2>Company Sign Up</h2>
+        <p class="form-sub">Post your first project and connect with Jordan's best student talent.</p>
+
+        <form id="company-form" action="https://formspree.io/f/xjgngzbk" method="POST">
+
+          <div class="form-group">
+            <label for="c-name">Company Name *</label>
+            <input type="text" id="c-name" name="company_name" placeholder="Riyada Tech" required />
+          </div>
+
+          <div class="form-group">
+            <label for="c-industry">Industry *</label>
+            <select id="c-industry" name="industry" required>
+              <option value="" disabled selected>Select your industry</option>
+              <option>Technology & Software</option>
+              <option>Marketing & Advertising</option>
+              <option>E-Commerce & Retail</option>
+              <option>Media & Publishing</option>
+              <option>Finance & Fintech</option>
+              <option>Education & Training</option>
+              <option>Healthcare</option>
+              <option>Real Estate</option>
+              <option>Food & Hospitality</option>
+              <option>Consulting</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="c-contact">Contact Person *</label>
+              <input type="text" id="c-contact" name="contact_name" placeholder="Full Name" required />
+            </div>
+            <div class="form-group">
+              <label for="c-role">Their Role *</label>
+              <input type="text" id="c-role" name="contact_role" placeholder="e.g. HR Manager" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="c-email">Work Email *</label>
+            <input type="email" id="c-email" name="email" placeholder="contact@company.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="c-phone">Phone Number *</label>
+            <input type="tel" id="c-phone" name="phone" placeholder="+962 6X XXX XXXX" required />
+          </div>
+
+          <div class="form-group">
+            <label for="c-website">Company Website (optional)</label>
+            <input type="url" id="c-website" name="website" placeholder="https://yourcompany.com" />
+          </div>
+
+          <div class="form-group">
+            <label for="c-need">What kind of help are you looking for? *</label>
+            <select id="c-need" name="looking_for" required>
+              <option value="" disabled selected>Select a category</option>
+              <option>Graphic Design</option>
+              <option>Web Development</option>
+              <option>Content Writing & Copywriting</option>
+              <option>Social Media Management</option>
+              <option>Video Editing & Production</option>
+              <option>Translation (Arabic/English)</option>
+              <option>Data Entry & Analysis</option>
+              <option>Photography</option>
+              <option>Other / Not sure yet</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="c-message">Tell us a bit about the project (optional)</label>
+            <textarea id="c-message" name="project_description" rows="4" placeholder="Brief description of what you need and your timeline..."></textarea>
+          </div>
+
+          <button type="submit" class="form-submit">Submit & Get Matched →</button>
+          <p class="form-note">We'll review your request and match you with the right student talent within 48 hours.</p>
+        </form>
+
+        <div id="company-success" class="form-success">
+          <div class="success-icon">✅</div>
+          <h3>Request received!</h3>
+          <p>Our team will review your submission and get back to you within 48 hours with matched student profiles.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="7" fill="#F4A017"/><text y="24" x="5" font-size="22" font-family="Inter,sans-serif" font-weight="900" fill="#0D1B2A">T</text></svg>
+            Taleb<span class="gold">.</span>
+          </a>
+          <p>Connecting Jordanian university students with local companies for real freelance work.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <a href="jobs.html">Browse Jobs</a>
+          <a href="students.html">For Students</a>
+          <a href="companies.html">For Companies</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="#">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2025 Taleb. Built for Jordan's students.</div>
+        <div>Made with ❤️ in <span>Amman</span></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
